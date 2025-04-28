@@ -1,9 +1,15 @@
 # New enchantments
+
+
+
+
 ### Ice Aspect
 **Supported Items:** Sword  
 **Max Level:** 2  
 **Found:** guaranteed spawn in ancient city ice box chests, trial chamber normal vaults  
 **Description:** Has 10% chance with level 1 and 20% chance with level 2 to freeze enemies for 3 seconds, making them immobile. Players are still able to move their camera and fight back while frozen. Incompatible with fire aspect and websnare.
+
+
 
 ### Luminosity
 **Supported Items:** Chestplate  
@@ -11,11 +17,15 @@
 **Found:** enchantment table; villager trades, random loot  
 **Description:** Makes you emit a light level of 5 with level 1, 10 with level 2, and 15 with level 3.  
 
+
+
 ### Precision
 **Supported Items:** Bow, Crossbow  
 **Max Level:** 2  
 **Found:** enchantment table (crossbow only); villager trades, random loot  
 **Description:** Reduces curve from projectile trajectory, increasing accuracy. Higher level increases range of effectiveness.  
+
+
 
 ### Retrieval
 **Supported Items:** Chestplate  
@@ -23,11 +33,15 @@
 **Found:** enchantment table; villager trades, random loot  
 **Description:** Arrows shot at you have a chance to go into your inventory, effectively letting you steal it. Potion effects from tipped arrows are used up and lost when stolen. Higher level has more chance for arrow to be retrieved with an 80% chance at level 4.
 
+
+
 ### Scorch Walker
 **Supported Items:** Boots  
 **Max Level:** 2  
 **Found:** villager trades, random loot  
 **Description:** Lava counterpart of frost walker, creates magma blocks for you to walk on lava. Also protects you from magma and powder snow damage.
+
+
 
 ### Skyguard
 **Supported Items:** Elytra  
@@ -35,11 +49,15 @@
 **Found:** end city loot chests  
 **Description:** Basically the protection enchantment but for Elytra.  
 
+
+
 ### Swift Strike
 **Supported Items:** Sword/axe  
 **Max Level:** 5  
 **Found:** enchantment table (sword only); villager trades, random loot  
 **Description:** Decreases attack cooldown.  
+
+
 
 ### Vitality
 **Supported Items:** Shield  
@@ -47,11 +65,15 @@
 **Found:** enchantment table, villager trades, random loot  
 **Description:** Increases your max health by one extra heart per level.
 
+
+
 ### Websnare
 **Supported Items:** Sword  
 **Max Level:** 2  
 **Found:** villager trades, random loot  
 **Description:** There's a chance a cobweb spawns under the victim, trapping them in it. Incompatible with fire aspect and ice aspect.  
+
+
 
 ### Breezing Arrow
 **Supported Items:** Ranged  
@@ -59,11 +81,15 @@
 **Found:** Enchantmenting table, mob equipment, loot in chests  
 **Description:** On impact, the arrow will create a gust of wind that pushes entities away from the impact point. If the arrow hits an entity, it'll be sent briefly into the air.  
 
+
+
 ### Explosive Arrow  
 **Supported Items:** Ranged  
 **Max Level:** 4  
 **Found:** Loot in chests  
 **Description:** The arrow will explode on impact, dealing damage to entities and destroying blocks, the shooter is immune to this explosion.  
+
+
 
 ### Accuracy Shot
 **Supported Items:** Ranged  
@@ -71,11 +97,15 @@
 **Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
 **Description:** The shot arrow will go straight to the target, ignoring gravity, after long delay, the arrow will disappear.  
 
+
+
 ### Echo Shot
 **Supported Items:** Ranged  
 **Max Level:** 2  
 **Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
 **Description:** The arrow has the power of the warden, it will explode on impact, inflicting damage to entities and not destroying blocks, the shooter is immune to this explosion.  
+
+
 
 ### Storm Arrow
 **Supported Items:** Ranged  
@@ -83,31 +113,46 @@
 **Found:** Enchanting table, mob equipment, loot in chests  
 **Description:** When arrow hit block, or entity, he has a chance to summon a lightning bolt at the impact point, dealing damage to entities and setting fire to blocks.  
 
+
+
 ### Eternal Frost
-**Supported Items:** Ranged
-**Max Level:** 1
-**Found:** Enchanting table, mob equipment, villagers, villager equipment
-**Description:** Transforms the ground into ice and slows targets, creating ice spikes on impact.
+**Supported Items:** Ranged  
+**Max Level:** 1  
+**Found:** Enchanting table, mob equipment, villagers, villager equipment  
+**Description:** Transforms the ground into ice and slows targets, creating ice spikes on impact.  
+
+
 
 ### Rebound
-**Supported Items:** Ranged
-**Max Level:** 3
-**Found:** Mob equipment
+**Supported Items:** Ranged  
+**Max Level:** 3  
+**Found:** Mob equipment  
 **Description:** Arrows bounce off walls and apply their effects with each bounce.
 
 
+
+
+
 # New curses
+
+
+
+
 ### Curse of Clumsiness
 **Supported Items:** Tools/weapons  
 **Max Level:** 1  
 **Found:** villager trades, random loot  
 **Description:** When items enchanted with this curse are used to attack or mine, they have a chance to drop on the ground.  
 
+
+
 ### Curse of Displacement
 **Supported Items:** Weapons  
 **Max Level:** 1  
 **Found:** villager trades, random loot  
 **Description:** Makes enemies teleport away sometimes. The algorithm will try to tp them behind you.  
+
+
 
 ### Curse of Double Edge
 **Supported Items:** Weapons  
