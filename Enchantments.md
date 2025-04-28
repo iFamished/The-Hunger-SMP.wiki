@@ -1,0 +1,85 @@
+# New enchantments
+### Ice Aspect
+**Supported Items:** Sword  
+**Max Level:** 2  
+**Found:** guaranteed spawn in ancient city ice box chests, trial chamber normal vaults  
+**Description:** Has 10% chance with level 1 and 20% chance with level 2 to freeze enemies for 3 seconds, making them immobile. Players are still able to move their camera and fight back while frozen. Incompatible with fire aspect and websnare.
+
+### Luminosity
+**Supported Items:** Chestplate  
+**Max Level:** 3  
+**Found:** enchantment table; villager trades, random loot  
+**Description:** Makes you emit a light level of 5 with level 1, 10 with level 2, and 15 with level 3.  
+
+### Precision
+**Supported Items:** Bow, Crossbow  
+**Max Level:** 2  
+**Found:** enchantment table (crossbow only); villager trades, random loot  
+**Description:** Reduces curve from projectile trajectory, increasing accuracy. Higher level increases range of effectiveness.  
+
+### Retrieval
+Supported Items: Chestplate
+Max Level: 4
+Found: enchantment table; villager trades, random loot
+Description: Arrows shot at you have a chance to go into your inventory, effectively letting you steal it. Potion effects from tipped arrows are used up and lost when stolen. Higher level has more chance for arrow to be retrieved with an 80% chance at level 4.
+
+Scorch Walker
+Supported Items: Boots
+Max Level: 2
+Found: villager trades, random loot
+Description: Lava counterpart of frost walker, creates magma blocks for you to walk on lava. Also protects you from magma and powder snow damage.
+
+Skyguard
+Supported Items: Elytra
+Max Level: 4
+Found: end city loot chests
+Description: Basically the protection enchantment but for elytras.
+
+Stride
+Supported Items: Leggings
+Max Level: 3
+Found: enchantment table; villager trades, random loot
+Description: Allows you to step up full blocks without jumping as if they were stairs.
+
+Swift Strike
+Supported Items: Sword/axe
+Max Level: 5
+Found: enchantment table (sword only); villager trades, random loot
+Description: Decreases attack cooldown.
+
+Toxic
+Supported Items: Bows/Crossbows
+Max Level: 1
+Found: enchantment table (crossbow only); villager trades, random loot
+Description: Makes arrows inflict poison on victim for 11 seconds. Undead mobs are immune to this enchantment.
+
+Vitality
+Supported Items: Chestplate
+Max Level: 3
+Found: enchantment table, villager trades, random loot
+Description: Increases your max health to 13 hearts with level 3.
+
+Websnare
+Supported Items: Sword
+Max Level: 2
+Found: villager trades, random loot
+Description: There's a chance a cobweb spawns under the victim, trapping them in it. Incompatible with fire aspect and ice aspect.
+
+# New curses
+### Curse of Clumsiness
+**Supported Items:** Tools/weapons  
+**Max Level:** 1  
+**Found:** villager trades, random loot  
+**Description:** When items enchanted with this curse are used to attack or mine, they have a chance to drop on the ground.  
+
+### Curse of Displacement
+**Supported Items:** Weapons  
+**Max Level:** 1  
+**Found:** villager trades, random loot  
+**Description:** Makes enemies teleport away sometimes. The algorithm will try to tp them behind you.  
+
+### Curse of Double Edge
+**Supported Items:** Weapons  
+**Max Level:** 1  
+**Found:** villager trades, random loot  
+**Description:** Weapons enchanted with this curse have a 40% chance to deal damage to you when used.  
