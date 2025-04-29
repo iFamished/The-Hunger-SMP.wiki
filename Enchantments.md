@@ -140,8 +140,8 @@
 
 
 ### Life Steal
-**Supported Items:** Sword, Axe, Mace
-**Max Level:** 3
+**Supported Items:** Sword, Axe, Mace  
+**Max Level:** 3  
 **Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
 **Description:** When the player hit an entity, the player will recover some health.
 
@@ -164,7 +164,7 @@
 
 
 ### Breath of Gungnir
-**Supported Items:** Trident
+**Supported Items:** Trident  
 **Max Level:** 3  
 **Found:** Enchanting table  
 **Description:** Transforms the ground into ice and slows targets, creating ice spikes on impact.
@@ -191,7 +191,7 @@
 **Supported Items:** Mace  
 **Max Level:** 1  
 **Found:** Enchanting table, mob equipment, loot in chests  
-**Description:** Creates a seismic wave that launches targets into the air when sneaking.  
+**Description:** Creates a seismic wave that launches targets into the air when sneaking.
 
 
 
@@ -205,45 +205,144 @@
 
 ### Timber
 **Supported Items:** Axe  
-**Max Level:** 
-**Found:** 
+**Max Level:** 1  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
 **Description:** When the player breaks a wood block, all the connected wood blocks will be broken.
 
 
 
 ### Scyther  
 **Supported Items:** Hoe  
-**Max Level:** 
-**Found:** 
+**Max Level:** 3  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
 **Description:** Use left click on grass to transform it into farmland in zone depending of level.
 
 
 
 ### Harvest	
-**Supported Items:** Hoe  
-**Max Level:** 
-**Found:** 
+**Supported Items:** Hoe   
+**Max Level:** 3  
+**Found:** Enchanting table, villagers, villager equipment   
 **Description:** Enhances farming capabilities, likely by improving crop harvesting efficiency.  
 
 
 
 ### Auto Smelt
-**Supported Items:**  
-**Max Level:**  
-**Found:**  
+**Supported Items:** All tools  
+**Max Level:** 1  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
 **Description:** When the player breaks a block, the block will be automatically smelted.
 
 
 
 ### Mining+
-**Supported Items:**  
-**Max Level:**  
-**Found:**  
+**Supported Items:** All tools  
+**Max Level:** 1  
+**Found:** Villagers, villager equipment  
 **Description:** Breaks blocks in a 3x3 zone, depending of the direction of the player.
 
 
 
+### Venom Protection
+**Supported Items:** All armor  
+**Max Level:** 4  
+**Found:** Enchanting table, mob equipment, loot in chests  
+**Description:** Protects the player from poison, with superior level, the player will be immune to wither.
 
+
+
+### Fury
+**Supported Items:** All armor  
+**Max Level:** 3  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Description:** Decreases armor protection but increases attack damage and adds penetration to the attack.	
+
+
+
+### Voidless
+**Supported Items:** Helmet   
+**Max Level:** 1  
+**Found:** Loot in chests  
+**Description:** The player is immune to the void, the player will got a brief levitation effect when he falls into the void.
+
+
+
+### Builder Arm
+**Supported Items:** Chestplate  
+**Max Level:** 3  
+**Found:** Loot in chests  
+**Description:** The player can place blocks from more distance, the player can also break blocks from more distance.
+
+
+### Magnet
+**Supported Items:** Chestplate  
+**Max Level:** 1  
+**Found:** Enchanting table, loot in chests  
+**Description:** Attracts nearby items to the player automatically.
+
+
+### Kinetic Protection
+**Supported Items:** Elytra  
+**Max Level:** 5  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment   
+**Description:** Reduces damage from flying into walls or other obstacles while using elytra.
+
+
+### Fast Swim
+**Supported Items:** Leggings  
+**Max Level:** 1  
+**Found:** Enchanting table, villagers, villager equipment  
+**Description:** The player can swim faster.
+
+
+###  Leaping
+**Supported Items:** Leggings  
+**Max Level:** 3  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Description:** The player can jump higher.
+
+
+### Cavalier Egis
+**Supported Items:** Mount equipment  
+**Max Level:** 5  
+**Found:** Loot in chests, villager eqipment  
+**Description:** Provides damage protection to the mount, reducing damage taken from most sources.
+
+
+### Agility
+**Supported Items:** Boots   
+**Max Level:** 2  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Description:** Increases the player's speed.
+
+
+
+### Ethereal Leap
+**Supported Items:** Mount equipment  
+**Max Level:** 7  
+**Found:** Loot in chests, villager equipment  
+**Description:** Increases the mount's jump strength and reduces fall damage.
+
+
+### Velocity
+**Supported Items:** Mount  
+**Max Level:** 4  
+**Found:** Loot in chests, villager equipment  
+**Description:** Increases the movement speed of the mount significantly.
+
+
+### Steel Fang
+**Supported Items:** Wolf Armor  
+**Max Level:** 3  
+**Found:** Loot in chests, villager equipment  
+**Description:** Increases the attack damage of tamed wolves.
+
+
+### Xp Boost
+**Supported Items:** All  
+**Max Level:** 3  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Description:** Increase the player's experience gain when killing entities.
 
 
 
@@ -273,3 +372,11 @@
 **Max Level:** 1  
 **Found:** villager trades, random loot  
 **Description:** Weapons enchanted with this curse have a 40% chance to deal damage to you when used.  
+
+
+
+### Curse of Breaking
+**Supported Items:** All  
+**Max Level:** 5  
+**Found:**  Loot in chests  
+**Description:** The item loses durability with each use.
