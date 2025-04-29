@@ -158,48 +158,89 @@
 ### Critical
 **Supported Items:** Sword  
 **Max Level:** 4  
-**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment   
 **Description:** Has a chance to ignore a portion of the enemy's armor when attacking.  
 
 
 
 ### Breath of Gungnir
-**Supported Items:** 
-**Max Level:** 
-**Found:** 
+**Supported Items:** Trident
+**Max Level:** 3  
+**Found:** Enchanting table  
 **Description:** Transforms the ground into ice and slows targets, creating ice spikes on impact.
 
 
 
 ### Striker
-**Supported Items:** 
-**Max Level:** 
-**Found:** 
+**Supported Items:** Mace  
+**Max Level:** 2  
+**Found:** Villagers  
 **Description:** When the player smash an entity with mace, have chance to create a lightning bolt at the impact point.
 
 
 
 ### Wind Propulsion
-**Supported Items:** 
-**Max Level:** 
-**Found:** 
+**Supported Items:** Mace  
+**Max Level:** 3  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
 **Description:** When the player is on ground, he can attack the ground to propel himself in the air.
 
 
 
 ### Telluric Wave
-**Supported Items:** 
-**Max Level:** 
-**Found:** 
+**Supported Items:** Mace  
+**Max Level:** 1  
+**Found:** Enchanting table, mob equipment, loot in chests
 **Description:** Creates a seismic wave that launches targets into the air when sneaking.
 
 
 
 ### Vein Miner
+**Supported Items:** Pickaxe
+**Max Level:** 1  
+**Found:** Loot in chests, villagers, villager equipment  
+**Description:** When the player breaks a block, all the connected minerals of the same type will be broken.
+
+
+
+### Timber
+**Supported Items:** Axe
+**Max Level:** 
+**Found:** 
+**Description:** When the player breaks a wood block, all the connected wood blocks will be broken.
+
+
+
+### Scyther  
+**Supported Items:** Hoe  
+**Max Level:** 
+**Found:** 
+**Description:** Use left click on grass to transform it into farmland in zone depending of level.
+
+
+
+### Harvest	
+**Supported Items:** Hoe
+**Max Level:** 
+**Found:** 
+**Description:** Enhances farming capabilities, likely by improving crop harvesting efficiency.  
+
+
+
+### Auto Smelt
 **Supported Items:** 
 **Max Level:** 
 **Found:** 
-**Description:** When the player breaks a block, all the connected minerals of the same type will be broken.
+**Description:** When the player breaks a block, the block will be automatically smelted.
+
+
+
+### Mining+
+**Supported Items:** 
+**Max Level:** 
+**Found:** 
+**Description:** Breaks blocks in a 3x3 zone, depending of the direction of the player.
+
 
 
 
