@@ -190,13 +190,13 @@
 ### Telluric Wave
 **Supported Items:** Mace  
 **Max Level:** 1  
-**Found:** Enchanting table, mob equipment, loot in chests
-**Description:** Creates a seismic wave that launches targets into the air when sneaking.
+**Found:** Enchanting table, mob equipment, loot in chests  
+**Description:** Creates a seismic wave that launches targets into the air when sneaking.  
 
 
 
 ### Vein Miner
-**Supported Items:** Pickaxe
+**Supported Items:** Pickaxe  
 **Max Level:** 1  
 **Found:** Loot in chests, villagers, villager equipment  
 **Description:** When the player breaks a block, all the connected minerals of the same type will be broken.
@@ -204,7 +204,7 @@
 
 
 ### Timber
-**Supported Items:** Axe
+**Supported Items:** Axe  
 **Max Level:** 
 **Found:** 
 **Description:** When the player breaks a wood block, all the connected wood blocks will be broken.
@@ -220,7 +220,7 @@
 
 
 ### Harvest	
-**Supported Items:** Hoe
+**Supported Items:** Hoe  
 **Max Level:** 
 **Found:** 
 **Description:** Enhances farming capabilities, likely by improving crop harvesting efficiency.  
@@ -228,17 +228,17 @@
 
 
 ### Auto Smelt
-**Supported Items:** 
-**Max Level:** 
-**Found:** 
+**Supported Items:**  
+**Max Level:**  
+**Found:**  
 **Description:** When the player breaks a block, the block will be automatically smelted.
 
 
 
 ### Mining+
-**Supported Items:** 
-**Max Level:** 
-**Found:** 
+**Supported Items:**  
+**Max Level:**  
+**Found:**  
 **Description:** Breaks blocks in a 3x3 zone, depending of the direction of the player.
 
 
