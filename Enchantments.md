@@ -127,7 +127,80 @@
 **Supported Items:** Ranged  
 **Max Level:** 3  
 **Found:** Mob equipment  
-**Description:** Arrows bounce off walls and apply their effects with each bounce.
+**Description:** Arrows bounce off walls and apply their effects with each bounce.  
+
+
+
+### Fear
+**Supported Items:** Sword  
+**Max Level:** 1  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Description:** When the player hits a creeper, it will reset the timer of the creeper explosion.
+
+
+
+### Life Steal
+**Supported Items:** Sword, Axe, Mace
+**Max Level:** 3
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Description:** When the player hit an entity, the player will recover some health.
+
+
+
+### Poison Aspect
+**Supported Items:** Sword, Axe, Mace  
+**Max Level:** 3  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Description:** Applies poison effect to players and wither effect to non-player entities when hit.  
+
+
+
+### Critical
+**Supported Items:** Sword  
+**Max Level:** 4  
+**Found:** Enchanting table, mob equipment, loot in chests, villagers, villager equipment  
+**Description:** Has a chance to ignore a portion of the enemy's armor when attacking.  
+
+
+
+### Breath of Gungnir
+**Supported Items:** 
+**Max Level:** 
+**Found:** 
+**Description:** Transforms the ground into ice and slows targets, creating ice spikes on impact.
+
+
+
+### Striker
+**Supported Items:** 
+**Max Level:** 
+**Found:** 
+**Description:** When the player smash an entity with mace, have chance to create a lightning bolt at the impact point.
+
+
+
+### Wind Propulsion
+**Supported Items:** 
+**Max Level:** 
+**Found:** 
+**Description:** When the player is on ground, he can attack the ground to propel himself in the air.
+
+
+
+### Telluric Wave
+**Supported Items:** 
+**Max Level:** 
+**Found:** 
+**Description:** Creates a seismic wave that launches targets into the air when sneaking.
+
+
+
+### Vein Miner
+**Supported Items:** 
+**Max Level:** 
+**Found:** 
+**Description:** When the player breaks a block, all the connected minerals of the same type will be broken.
+
 
 
 
